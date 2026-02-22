@@ -1,0 +1,2 @@
+# Jami---sifat
+Love
